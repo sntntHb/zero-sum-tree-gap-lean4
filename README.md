@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234793-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4793)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) proof of an **unbounded zero-sum vs. 2-color Ramsey separation** for subdivided stars $T_{a,b}$, quantitatively strengthening Theorem 1.6 of Chi, He, and Sun, *On three open problems in zero-sum Ramsey numbers* (`arXiv:2608.01206`, `ARXM-30162`).
 
