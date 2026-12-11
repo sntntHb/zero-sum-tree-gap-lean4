@@ -1,0 +1,23 @@
+{
+  "title": "Unbounded Zero-Sum vs. 2-Color Ramsey Separation for Subdivided Stars (arXiv:2608.01206)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) proof of an unbounded zero-sum vs. 2-color Ramsey separation for subdivided stars $T_{a,b}$, quantitatively strengthening Theorem 1.6 of Chi, He, and Sun, On three open problems in zero-sum Ramsey numbers (arXiv:2608.01206, ARXM-30162).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2608.01206",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
